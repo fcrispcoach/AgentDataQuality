@@ -1,0 +1,63 @@
+# Environment variables
+.env
+*.env
+.env.local
+.env.production
+.env.exemple
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.codes
+.pytest_cache/
+bin/
+etc/
+include/
+lib/
+lib64/
+share/
+
+
+# Streamlit
+.streamlit/
+
+# AWS
+.aws/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Data (opcional - se quiser versionar schemas, mantenha data/schemas/)
+data/cache/
+data/history/
+data/learning/
+
+# Configurações locais
+config/local.py
